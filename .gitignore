@@ -4,23 +4,6 @@ __pycache__/
 *$py.class
 *.so
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# 虚拟环境
 venv/
 env/
 ENV/
@@ -32,8 +15,6 @@ ENV/
 *.swp
 *.swo
 *~
-
-# 操作系统
 .DS_Store
 Thumbs.db
 
@@ -44,29 +25,37 @@ models/
 *.pt
 *.pth
 
-# Hugging Face缓存
+# HuggingFace缓存
 .cache/
 huggingface/
 
 # 输出文件
 outputs/
-*.png
-*.jpg
-*.jpeg
-
-# 临时文件
 temp/
 tmp/
 *.tmp
+*.png
+*.jpg
+*.jpeg
+*.bmp
 
 # 日志
 *.log
 logs/
 
-# 测试文件
+# 构建文件
+build/
+dist/
+*.spec
+
+# 测试
 test/
 tests/
 *.test.py
 
-# 文档生成
+# 文档构建
 docs/_build/
+
+# 其他
+*.bak
+*.orig

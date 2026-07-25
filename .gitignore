@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 模型文件
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Hugging Face缓存
+.cache/
+huggingface/
+
+# 输出文件
+outputs/
+*.png
+*.jpg
+*.jpeg
+
+# 临时文件
+temp/
+tmp/
+*.tmp
+
+# 日志
+*.log
+logs/
+
+# 测试文件
+test/
+tests/
+*.test.py
+
+# 文档生成
+docs/_build/

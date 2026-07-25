@@ -1,0 +1,14 @@
+# Git配置脚本
+
+请输入你的GitHub信息以配置提交：
+
+用户名: xiaowulai
+邮箱: xiaowulai@example.com
+
+# 临时配置（当前仓库）
+git config user.name "xiaowulai"
+git config user.email "xiaowulai@example.com"
+
+# 或者全局配置
+git config --global user.name "xiaowulai"
+git config --global user.email "xiaowulai@example.com"
